@@ -29,6 +29,8 @@ github.com/AzureAD/microsoft-authentication-library-for-go v1.10.0 h1:Byx2mFH6zO
 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.0/go.mod h1:OZ+YRWCg7N54lg8lzu1OiGRGbWsqPh+FEGHA7bvbLKA=
 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 h1:0O6j18nQDoIff6/mtosT5LNU2WehEwp+LqfX6699oqY=
 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1/go.mod h1:xdYAf5bjkOpsd3auA8riiJW4vneBubt9caavL7626jQ=
+github.com/AzureAD/microsoft-authentication-library-for-go v1.11.0 h1:lDf5er9SxkOWZLeaeXR0ALNlO6edOqIy5kWfXo89Chc=
+github.com/AzureAD/microsoft-authentication-library-for-go v1.11.0/go.mod h1:TiXSWOkOtwyNv43PGNZB1sKD6eTQ7VFjAvqsGGQhjlw=
 github.com/BurntSushi/toml v0.3.1/go.mod h1:xHWCNGjB5oqiDr8zfno3MHue2Ht5sIBksp03qcyfWMU=
 github.com/BurntSushi/toml v1.5.0 h1:W5quZX/G/csjUnuI8SUYlsHs9M38FC7znL0lIO+DvMg=
 github.com/BurntSushi/toml v1.5.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
